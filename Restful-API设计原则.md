@@ -1,8 +1,15 @@
-### URL格式：http[s]://IP:PORT/api/ver/resources
+### 访问方式
+所有API通过 `http[s]://{域名|ip}[:port]/api` 进行访问，传递的数据采用JSON格式。此外，在调用接口时，需将
+`Accept: application/vnd.公司名称.com.v3+json` 
+放置于请求头中，来标定请求的API的版本。
+
+时间属性的值均采用ISO 8601的格式：`YYYY-MM-DDTHH:MM:SSZ`。
+
+示例：
 
 ```
-  http://ip:port/api/v1/users 获取所有用户的信息
-  http://ip:port/api/v1/usres/:userid 获取给定用户的信息
+  http://ip:port/api/users 获取所有用户的信息
+  http://ip:port/api/usres/:userid 获取给定用户的信息
 ```
 
 ### 状态码
