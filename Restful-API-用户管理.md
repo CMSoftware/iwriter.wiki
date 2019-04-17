@@ -6,10 +6,14 @@
    |username|string|否|登录名称，全局唯一|
    |name|string|否|姓名|
    |email|string|否|电子邮箱，只允许绑定一个用户|
+   |pic|string|是|头像文件名称|
    |QQ|string|是|QQ号，只允许绑定一个用户|
    |wechat|string|是|微信号，只允许绑定一个用户|
    |phone|string|是|手机号码，只允许绑定一个用户|
    |state|string|否|用户状态：注册/激活（正常）/锁定/注销|
+   |works|int|否|作品数量，默认值为0|
+   |fans|int|否|粉丝数量，默认值为0|
+   |focus|int|否|关注数量，默认值为0|
    |token|string|是|授权token，不允许用户设值的属性|
    |timeout|datetime|是|授权超时时间，不允许用户设值的属性|
 
