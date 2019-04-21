@@ -4,7 +4,7 @@
     
     请求调用：`GET  /users/:userid/projects[/:projectid | ?id=xxxx]`
     
-    请求参数：`:userid`=用户标识符；`:projectid | id'=项目标识符
+    请求参数：`:userid`=用户标识符；`:projectid | id`=项目标识符
     
     访问限制：没有携带身份认证信息时，返回给定用户的公开项目；携带身份认证信息时，返回给定用户的所有项目。
     
@@ -29,9 +29,11 @@
     
     请求调用：
         
-        `PUT   /users/:userid/projects[/:projectid | ?id=xxxx]`
-        或
-        `PATCH /users/:userid/projects[/:projectid | ?id=xxxx]`
+    ```
+    PUT   /users/:userid/projects[/:projectid | ?id=xxxx]
+    或
+    PATCH /users/:userid/projects[/:projectid | ?id=xxxx]
+    ```
 
     请求参数
     
